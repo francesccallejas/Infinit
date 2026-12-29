@@ -10,6 +10,7 @@
 import { esc, A, url } from '../lib.mjs';
 import { readFileSync } from 'node:fs';
 import { C as SECTOR } from './leisure.mjs';
+import { nextOf } from '../data.mjs';
 import { T } from '../i18n.mjs';
 import { head, end, ending } from '../layout.mjs';
 import { chip, caseHero, meta, about, video, nextCase } from './case.mjs';
@@ -236,7 +237,7 @@ ${WEB.map((w, i) => `<div class="ws-st" role="tabpanel" id="ws-p${i}" aria-label
     meta(c.meta.map((r, i) => i === 2 ? [...r, [url(lang, 'leisure'), SECTOR[lang].lbl]] : r)),
     about(c),
     spd, gap, spn, win, mat, gobo, mark, web, frames,
-    nextCase(ctx, 'bunnker'),
+    nextCase(ctx, nextOf('induktor')),
     ending(ctx, { cls: 'afternx' }),
   ].join('\n');
 

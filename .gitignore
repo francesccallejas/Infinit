@@ -14,3 +14,4 @@ wordmark_gap*.svg
 # Local tooling for .site/og.mjs (sharp)
 .site/node_modules/
 node_modules/
+.qa/

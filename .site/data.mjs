@@ -63,6 +63,13 @@ export const P = [
     img: I + 'Almirall.webp', g: [] },
 ];
 P.forEach(p => { p.all = [p.img, ...p.g]; });
+
+// Next-case chain: each case page links to the next one, the last back to the first.
+// Template cases (.site/cases/*.mjs, see cases.mjs) are added after the hand-made ones.
+export const CHAIN = ['bunnker', 'relats', 'induktor'];
+export const nextOf = key => CHAIN[(CHAIN.indexOf(key) + 1) % CHAIN.length];
+// Sector page key → { img, case, name, C } for sector pages that have no case of their own (filled by cases.mjs).
+export const PROOF = {};
 export const src = p => /^https?:/.test(p) ? p : A(p);
 
 // Client logos for the marquee — each has its own height so the visual weight is equal (ink-area normalised).

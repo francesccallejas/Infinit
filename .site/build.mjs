@@ -37,6 +37,8 @@ import { sectors, INDUSTRIES, MOMENTS } from './pages/sectors.mjs';
 import { workidx } from './pages/workidx.mjs';
 import { journal, article } from './pages/journal.mjs';
 import { A as ARTICLES, SLUGS } from './jdata.mjs';
+import { LIST as CASE_LIST } from './cases.mjs'; // template cases: registers their routes, projects, chain, JSON-LD
+import { caseKit } from './pages/casekit.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const out = (p, s) => { const f = join(ROOT, p); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, s); };
@@ -56,6 +58,7 @@ const PAGES = [
   { page: 'bunnker', kind: 'work', render: bunnker },
   { page: 'relats', kind: 'work', render: relats },
   { page: 'induktor', kind: 'work', render: induktor },
+  ...CASE_LIST.map(k => ({ page: k.slug, kind: 'work', render: ctx => caseKit(ctx, k) })),
   { page: 'industrial', kind: 'sector', render: industrial },
   { page: 'automotive', kind: 'sector', render: automotive },
   { page: 'food', kind: 'sector', render: food },
@@ -187,7 +190,7 @@ const today = new Date().toISOString().slice(0, 10);
 // lastmod = last commit of the page's own source module (today if it has uncommitted changes or no history).
 const lastmod = page => {
   // Articles: their Markdown files; the Journal index: the journal folder; other pages: their module.
-  const f = page.startsWith('j:') ? `.site/journal/*` : page === 'journal' ? '.site/journal .site/pages/journal.mjs' : `.site/pages/${page}.mjs`;
+  const f = page.startsWith('j:') ? `.site/journal/*` : page === 'journal' ? '.site/journal .site/pages/journal.mjs' : CASE_LIST.some(k => k.slug === page) ? `.site/cases/${page}.mjs` : `.site/pages/${page}.mjs`;
   try {
     if (execSync(`git status --porcelain -- ${f}`, { cwd: ROOT }).toString().trim()) return today;
     return execSync(`git log -1 --format=%cs -- ${f}`, { cwd: ROOT }).toString().trim() || today;

@@ -6,6 +6,7 @@
 import { url, abs, esc, A } from '../lib.mjs';
 import { T } from '../i18n.mjs';
 import { head, end, ending } from '../layout.mjs';
+import { PROOF } from '../data.mjs';
 import { chip } from './case.mjs';
 import { J, row, forPage } from './journal.mjs';
 
@@ -110,7 +111,9 @@ export function sectorPage(ctx, def) {
   // prices aren't published (e.g. GEO, fractional CMO). def.sharedFaq picks shared questions by index.
   const keep = def.sharedFaq || (def.prices === false ? [3, 4, 5] : null);
   const shared = keep ? keep.map(i => SHARED[lang].faq[i]) : SHARED[lang].faq;
-  const c = { ...SHARED[lang], ...own, faq: [...(own.faq || []), ...shared] };
+  // A sector without a case of its own shows a template case of that sector (cases.mjs), with that case's copy.
+  const proofDef = def.proof || PROOF[page];
+  const c = { ...SHARED[lang], ...own, ...(def.proof ? {} : PROOF[page]?.C[lang]), faq: [...(own.faq || []), ...shared] };
 
   const hero = `<section class="ch dark" id="top"><div class="ch-bg${def.dim ? ' dim' : ''}"><div class="img"><img src="${A(def.hero)}" alt="" fetchpriority="high"></div></div>
 <div class="ch-t"><a class="gbtn" href="${url(lang, 'sectors')}"><span class="ar bk" aria-hidden="true">←</span><span class="roll">${esc(c.allSec)}</span></a><span class="lbl">${esc(c.lbl)}</span></div>
@@ -136,8 +139,8 @@ export function sectorPage(ctx, def) {
 <tbody>${c.px.map(r => `<tr>${r.map(v => `<td>${esc(v).replace(/(\d) (k€)/g, '$1\u00a0$2')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
 <p class="pz-n">${esc(c.pxNote)}</p></section>`;
 
-  const proof = def.proof ? `<section class="full" style="margin-top:clamp(90px,11vw,170px)"><div class="img"><img src="${A(def.proof.img)}" alt="${esc(c.caseL)}" loading="lazy"></div><div><span class="lbl">${esc(c.caseL)}</span><h2 class="h2" data-lines>${esc(c.caseH)}</h2><p>${esc(c.caseP)}</p>
-<a class="gbtn" href="${url(lang, def.proof.case)}" style="align-self:flex-start"><span class="roll">${esc(c.caseBtn)}</span><span class="ar" aria-hidden="true">↗</span></a></div></section>` : '';
+  const proof = proofDef ? `<section class="full" style="margin-top:clamp(90px,11vw,170px)"><div class="img"><img src="${A(proofDef.img)}" alt="${esc(c.caseL)}" loading="lazy"></div><div><span class="lbl">${esc(c.caseL)}</span><h2 class="h2" data-lines>${esc(c.caseH)}</h2><p>${esc(c.caseP)}</p>
+<a class="gbtn" href="${url(lang, proofDef.case)}" style="align-self:flex-start"><span class="roll">${esc(c.caseBtn)}</span><span class="ar" aria-hidden="true">↗</span></a></div></section>` : '';
   const exp = `<section class="blk"><span class="lbl">${esc(c.expL)}</span><p class="xa">${esc(c.exp)}</p></section>`;
 
   const faq = `<section class="blk faq"><div class="faq-h"><span class="lbl">${esc(c.faqL)}</span><h2 class="h2" data-lines>${esc(c.faqH)}</h2></div>
@@ -151,7 +154,7 @@ export function sectorPage(ctx, def) {
   const more = `<section class="blk"><span class="lbl">${esc(isInd ? c.moreInd : c.moreMom)}</span><div class="tgs" style="margin-top:16px">${group.filter(k => k !== page).map(k => `<a class="tg" href="${url(lang, k)}">${esc(REG.sectorName(k, lang))}</a>`).join('')}<a class="tg" href="${url(lang, 'sectors')}">${esc(t.ftAll)}</a></div></section>`;
 
   const ld = { name: c.lbl, serviceType: 'Branding', audience: c.meta[0][1] + ' · ' + c.meta[1][1] + ' · ' + c.meta[3][1], faq: c.faq, // the visible questions (sector-specific + shared), same as the page
-    ...(def.proof ? { caseName: def.proof.name, caseUrl: abs(lang, def.proof.case) } : {}) };
+    ...(proofDef ? { caseName: proofDef.name, caseUrl: abs(lang, proofDef.case) } : {}) };
   return head(ctx, { title: c.title, desc: c.desc, og: def.og, css: ['inner', 'seo'], ld }) +
     `\n<main id="main">\n${[hero, meta, problem, signs, how, def.prices === false ? '' : prices, proof, exp, faq, journal, more, ending(ctx)].filter(Boolean).join('\n')}\n</main>\n` + end(ctx);
 }
