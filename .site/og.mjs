@@ -8,6 +8,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROUTES, wm, ogName } from './lib.mjs';
 import './jdata.mjs'; // adds the article routes
+import './cases.mjs'; // adds the template case routes
 
 const { chromium } = await import(process.env.PW || 'playwright');
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');

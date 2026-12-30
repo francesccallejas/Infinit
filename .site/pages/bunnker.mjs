@@ -2,6 +2,7 @@
 import { esc, A, url } from '../lib.mjs';
 import { C as SECTOR } from './realestate.mjs';
 import { T } from '../i18n.mjs';
+import { nextOf } from '../data.mjs';
 import { head, end, ending } from '../layout.mjs';
 import { chip, caseHero, meta, about, video, nextCase, swatches } from './case.mjs';
 
@@ -101,7 +102,7 @@ ${video({ file: B + 'web.mp4', poster: B + 'web-poster.jpg', label: c.vWeb, dela
     `<section class="blk"><div class="sh"><div><span class="lbl">${esc(c.sysL)}</span><h2 class="h2" data-lines>${esc(c.sysH)}</h2></div></div>
 ${swatches([[c.sw[0], '#FE585A', '#fff'], [c.sw[1], '#524741', '#fff'], [c.sw[2], '#E8E5E0'], [c.sw[3], '#FFFFFF', '', true]])}
 <div class="tpf rv"><div><span class="lbl">${esc(c.typeL)}</span><span class="aa" aria-hidden="true">Aa</span></div><div><ul><li>Suisse Int’l <span>Regular</span></li><li style="font-weight:700">Suisse Int’l <span>SemiBold</span></li></ul></div></div></section>`,
-    nextCase(ctx, 'relats'),
+    nextCase(ctx, nextOf('bunnker')),
     ending(ctx, { cls: 'afternx' }),
   ].join('\n');
 
