@@ -65,15 +65,15 @@ export default {
         ['01 · El reto', 'Capacidad, no disfraz.', 'El mercado de accesorios vende la apariencia de capacidad: pintura negra, ruedas grandes, fotos con hoguera. Las piezas de ORMA están diseñadas, validadas e instaladas. La imagen tenía que demostrarlo antes de que nadie leyera una ficha.'],
         ['02 · La idea', 'Un corte, donde la pieza sale de la plancha.', 'La O está abierta arriba, como se corta el acero. El mismo corte funciona en pantalla, en una tapa de rueda y en metal cortado con láser. Cuando se corta el propio logo, la R también lo lleva, para que nada quede suelto.'],
         ['03 · El sistema', 'Ángulos rectos. Un rojo. Números en mono.', 'Seis neutros cálidos y un rojo, nunca más de una décima parte de la superficie. Una tienda en tres idiomas donde primero eliges la furgoneta, y todo lo que viene después encaja.']] } } },
-    { type: 'palette', mono: '"IBM Plex Mono",ui-monospace,monospace', colors: [['#FAFAF9', '#0B0C0D', 34], ['#0B0C0D', '#FAFAF9', 28], ['#F1EFEB', '#0B0C0D', 14], ['#2A2A2A', '#FAFAF9', 9], ['#B5AFA5', '#0B0C0D', 5], ['#686766', '#FAFAF9', 4], ['#FF4639', '#0B0C0D', 6]], t: {
+    { type: 'palette', mono: "'ORMA Plex Mono',ui-monospace,monospace", colors: [['#FAFAF9', '#0B0C0D', 34], ['#0B0C0D', '#FAFAF9', 28], ['#F1EFEB', '#0B0C0D', 14], ['#2A2A2A', '#FAFAF9', 9], ['#B5AFA5', '#0B0C0D', 5], ['#686766', '#FAFAF9', 4], ['#FF4639', '#0B0C0D', 6]], t: {
       en: { alt: 'The palette at its real proportion: paper, ink, bone, graphite, dust, stone and one red', names: [['Paper', 'Ground'], ['Ink', 'Type'], ['Bone 50', 'Panels'], ['Graphite', 'Product'], ['Dust', 'Lines'], ['Stone', 'Notes'], ['Red', 'One detail']] },
       ca: { alt: 'Paleta en proporció real: paper, negre, os, grafit, pols, pedra i un vermell', names: [['Paper', 'Fons'], ['Ink', 'Lletra'], ['Bone 50', 'Plafons'], ['Graphite', 'Producte'], ['Dust', 'Línies'], ['Stone', 'Notes'], ['Red', 'Un detall']] },
       es: { alt: 'Paleta en proporción real: papel, tinta, hueso, grafito, polvo, piedra y un rojo', names: [['Paper', 'Fondo'], ['Ink', 'Letra'], ['Bone 50', 'Paneles'], ['Graphite', 'Producto'], ['Dust', 'Líneas'], ['Stone', 'Notas'], ['Red', 'Un detalle']] } } },
     { type: 'type', fonts: [['ORMA Archivo', 'archivo.woff2', '500 800', '100% 125%'], ['ORMA General Sans', 'generalsans.woff2', '200 700'], ['ORMA Plex Mono', 'plexmono-400.woff2', '400']],
-      specs: [['AA', 'font-family:"ORMA Archivo";font-stretch:118%;font-weight:700'], ['Aa', 'font-family:"ORMA General Sans";font-weight:500'], ['0 1', 'font-family:"ORMA Plex Mono"']], t: {
-      en: { items: [['Archivo Expanded', 'Headlines · capitals, always at 118% width'], ['General Sans', 'Text and interface'], ['IBM Plex Mono', 'Every number: price, reference, torque, date']] },
-      ca: { items: [['Archivo Expanded', 'Titulars · majúscules, sempre al 118% d’amplada'], ['General Sans', 'Text i interfície'], ['IBM Plex Mono', 'Cada número: preu, referència, parell, data']] },
-      es: { items: [['Archivo Expanded', 'Titulares · mayúsculas, siempre al 118% de anchura'], ['General Sans', 'Texto e interfaz'], ['IBM Plex Mono', 'Cada número: precio, referencia, par, fecha']] } } },
+      specs: ["font-family:'ORMA Archivo';font-stretch:118%;font-weight:700;text-transform:uppercase;letter-spacing:-.01em;line-height:1", "font-family:'ORMA General Sans';font-weight:500;letter-spacing:-.02em", "font-family:'ORMA Plex Mono';letter-spacing:-.03em"], t: {
+      en: { items: [['Archivo Expanded', 'Headlines · capitals, always at 118% width', 'It has to be ready.'], ['General Sans', 'Text and interface', 'Every part is fitted on a real van.'], ['IBM Plex Mono', 'Every number: price, reference, torque, date', '0123456789']] },
+      ca: { items: [['Archivo Expanded', 'Titulars · majúscules, sempre al 118% d’amplada', 'Ha d’estar preparada.'], ['General Sans', 'Text i interfície', 'Cada peça es munta en una furgoneta real.'], ['IBM Plex Mono', 'Cada número: preu, referència, parell, data', '0123456789']] },
+      es: { items: [['Archivo Expanded', 'Titulares · mayúsculas, siempre al 118% de anchura', 'Tiene que estar preparada.'], ['General Sans', 'Texto e interfaz', 'Cada pieza se monta en una furgoneta real.'], ['IBM Plex Mono', 'Cada número: precio, referencia, par, fecha', '0123456789']] } } },
     { type: 'pair', imgs: ['s-beadlock.webp', 's-front.webp'], t: {
       en: { alts: ['The Expedition Wheel with beadlock ring, three-quarter view, in a dark studio', 'The front of a grey Sprinter in a forest, with the winch hidden behind the bumper'] },
       ca: { alts: ['Expedition Wheel amb anell beadlock, de tres quarts, en un estudi fosc', 'Frontal d’una Sprinter gris en un bosc, amb el cabrestant ocult darrere el para-xocs'] },
@@ -82,10 +82,10 @@ export default {
       en: { l: 'Product', p: 'Matt black, one red detail where the hand goes, and the O where another logo would shout.' },
       ca: { l: 'Producte', p: 'Negre mat, un detall vermell allà on va la mà, i la O on un altre logo cridaria.' },
       es: { l: 'Producto', p: 'Negro mate, un detalle rojo donde va la mano, y la O donde otro logo gritaría.' } } },
-    { type: 'rail', items: [{ img: 's-winch.webp' }, { img: 's-ladder.webp' }, { img: 's-rear.webp' }, { img: 's-bike.webp' }, { img: 's-34b.webp' }, { img: 's-cap.webp' }], t: {
-      en: { h: 'Measured on the van it goes on.', caps: ['Hidden winch kit', 'Cargo H2 ladder', 'Rear load', 'Cargo pull-out tray, bike', 'Expedition Wheel', 'The O, on the cap'] },
-      ca: { h: 'Mesurat a la furgoneta on va.', caps: ['Kit de cabrestant ocult', 'Escala Cargo H2', 'Càrrega posterior', 'Safata extraïble Cargo, bici', 'Expedition Wheel', 'La O, a la tapa'] },
-      es: { h: 'Medido en la furgoneta donde va.', caps: ['Kit de cabrestante oculto', 'Escalera Cargo H2', 'Carga trasera', 'Bandeja extraíble Cargo, bici', 'Expedition Wheel', 'La O, en la tapa'] } } },
+    { type: 'rail', items: [{ img: 's-ladder.webp' }, { img: 's-rear.webp' }, { img: 's-34b.webp' }, { img: 's-cap.webp' }], t: {
+      en: { h: 'Measured on the van it goes on.', caps: ['Cargo H2 ladder', 'Rear load', 'Expedition Wheel', 'The O, on the cap'] },
+      ca: { h: 'Mesurat a la furgoneta on va.', caps: ['Escala Cargo H2', 'Càrrega posterior', 'Expedition Wheel', 'La O, a la tapa'] },
+      es: { h: 'Medido en la furgoneta donde va.', caps: ['Escalera Cargo H2', 'Carga trasera', 'Expedition Wheel', 'La O, en la tapa'] } } },
     { type: 'photo', img: 's-van.webp', t: {
       en: { alt: 'A grey Sprinter side-on on a forest road, with the Expedition Wheel on the front', cap: 'Real vans, real places. Warm neutral colour, and no campfire.' },
       ca: { alt: 'Sprinter gris de costat en una pista de bosc, amb l’Expedition Wheel a la roda davantera', cap: 'Furgonetes reals, llocs reals. Color neutre i càlid, i cap foguera.' },
@@ -94,10 +94,10 @@ export default {
       en: { h: 'Take the brand home.', caps: ['The T-shirt', 'The bottle', 'The cap', 'The key ring'] },
       ca: { h: 'Per endur-se la marca.', caps: ['La samarreta', 'L’ampolla', 'La gorra', 'El clauer'] },
       es: { h: 'Para llevarse la marca.', caps: ['La camiseta', 'La botella', 'La gorra', 'El llavero'] } } },
-    { type: 'rail', dark: true, items: [{ video: 'intro.mp4', poster: 'intro-poster.webp' }, { video: 'roda.mp4', poster: 'roda-poster.webp' }, { video: 'nit.mp4', poster: 'nit-poster.webp' }, { video: 'posterior.mp4', poster: 'posterior-poster.webp' }], t: {
-      en: { h: 'In motion.', l: 'Micro videos', caps: ['The intro, on a loop', 'The wheel, shot by shot', 'The van, at night', 'The rear system, on the trail'] },
-      ca: { h: 'En moviment.', l: 'Microvídeos', caps: ['La intro, en bucle', 'La roda, pla a pla', 'La furgoneta, de nit', 'El sistema posterior, a la pista'] },
-      es: { h: 'En movimiento.', l: 'Microvídeos', caps: ['La intro, en bucle', 'La rueda, plano a plano', 'La furgoneta, de noche', 'El sistema trasero, en la pista'] } } },
+    { type: 'rail', dark: true, items: [{ video: 'intro.mp4', poster: 'intro-poster.webp' }, { video: 'roda.mp4', poster: 'roda-poster.webp' }, { video: 'nit.mp4', poster: 'nit-poster.webp' }], t: {
+      en: { h: 'In motion.', l: 'Micro videos', caps: ['The intro, on a loop', 'The wheel, shot by shot', 'The van, at night'] },
+      ca: { h: 'En moviment.', l: 'Microvídeos', caps: ['La intro, en bucle', 'La roda, pla a pla', 'La furgoneta, de nit'] },
+      es: { h: 'En movimiento.', l: 'Microvídeos', caps: ['La intro, en bucle', 'La rueda, plano a plano', 'La furgoneta, de noche'] } } },
     { type: 'social', imgs: [0, 1, 2, 3, 4, 5, 6, 7, 8].map(i => `ig-${i}.webp`), t: {
       en: { l: 'Instagram', h: 'A feed in grey, black and white.', p: 'The red waits for launch day. One thing per post, three posts per row.' },
       ca: { l: 'Instagram', h: 'Un feed en gris, negre i blanc.', p: 'El vermell espera el dia del llançament. Una cosa per post, tres posts per fila.' },

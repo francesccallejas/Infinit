@@ -59,7 +59,7 @@ ${b.film ? `<div class="sy-film"><button class="sy-stage" type="button" data-int
     steps: (b, x) => `<section class="sy-steps"><h2>${esc(x.h)}</h2>${x.items.map(([l, h, p]) => `<div class="sy-step rv"><span class="lbl">${esc(l)}</span><div><h3>${esc(h)}</h3><p>${esc(p)}</p></div></div>`).join('')}</section>`,
     // The client's typefaces, set in themselves (fonts from the case folder, loaded on this page only).
     type: (b, x) => `<style>${b.fonts.map(([fam, f, w, st]) => `@font-face{font-family:"${fam}";src:url(${F(f)}) format("woff2");font-weight:${w};${st ? `font-stretch:${st};` : ''}font-display:swap}`).join('')}</style>
-<div class="sy-type">${b.specs.map(([sample, style], i) => `<div><span class="aa" style="${style}" aria-hidden="true">${esc(sample)}</span><b>${esc(x.items[i][0])}</b><small>${esc(x.items[i][1])}</small></div>`).join('')}</div>`,
+<div class="sy-type">${b.specs.map((style, i) => `<div><p class="aa" style="${style}">${esc(x.items[i][2])}</p><b>${esc(x.items[i][0])}</b><small>${esc(x.items[i][1])}</small></div>`).join('')}</div>`,
     // A fixed grid (e.g. merchandise), every item visible at once.
     grid: (b, x) => `<section class="sy-rail"><div class="sy-rh"><h2>${esc(x.h)}</h2></div><div class="sy-grid" style="--r:${b.ratio || '4/5'}">${b.items.map((it, i) => `<figure><div class="sy-ph">${media(it, x.caps[i])}</div><p>${esc(x.caps[i])}</p></figure>`).join('')}</div></section>`,
     close: (b, x) => `<section class="sy-close"><p class="sy-big rv">${x.p}</p></section>`,
