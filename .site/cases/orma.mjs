@@ -75,9 +75,9 @@ export default {
       ca: { items: [['Archivo Expanded', 'Titulars · majúscules, sempre al 118% d’amplada', 'Ha d’estar preparada.'], ['General Sans', 'Text i interfície', 'Cada peça es munta en una furgoneta real.'], ['IBM Plex Mono', 'Cada número: preu, referència, parell, data', '0123456789']] },
       es: { items: [['Archivo Expanded', 'Titulares · mayúsculas, siempre al 118% de anchura', 'Tiene que estar preparada.'], ['General Sans', 'Texto e interfaz', 'Cada pieza se monta en una furgoneta real.'], ['IBM Plex Mono', 'Cada número: precio, referencia, par, fecha', '0123456789']] } } },
     { type: 'pair', imgs: ['s-beadlock.webp', 's-front.webp'], t: {
-      en: { alts: ['The Expedition Wheel with beadlock ring, three-quarter view, in a dark studio', 'The front of a grey Sprinter in a forest, with the winch hidden behind the bumper'] },
-      ca: { alts: ['Expedition Wheel amb anell beadlock, de tres quarts, en un estudi fosc', 'Frontal d’una Sprinter gris en un bosc, amb el cabrestant ocult darrere el para-xocs'] },
-      es: { alts: ['Expedition Wheel con anillo beadlock, de tres cuartos, en un estudio oscuro', 'Frontal de una Sprinter gris en un bosque, con el cabrestante oculto tras el parachoques'] } } },
+      en: { alts: ['The Expedition Wheel with beadlock ring, three-quarter view, in a dark studio', 'The front of a sand-coloured Sprinter, with the winch built into the bumper and the ORMA plate on it'] },
+      ca: { alts: ['Expedition Wheel amb anell beadlock, de tres quarts, en un estudi fosc', 'Frontal d’una Sprinter de color sorra, amb el cabrestant integrat al para-xocs i la placa d’ORMA'] },
+      es: { alts: ['Expedition Wheel con anillo beadlock, de tres cuartos, en un estudio oscuro', 'Frontal de una Sprinter de color arena, con el cabrestante integrado en el parachoques y la placa de ORMA'] } } },
     { type: 'line', t: {
       en: { l: 'Product', p: 'Matt black, one red detail where the hand goes, and the O where another logo would shout.' },
       ca: { l: 'Producte', p: 'Negre mat, un detall vermell allà on va la mà, i la O on un altre logo cridaria.' },
