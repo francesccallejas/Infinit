@@ -47,6 +47,10 @@ export const STORY = {
   social: ['l', 'h', 'p'],
   web: ['l', 'h', 'p', 'title', 'hint'],
   close: ['p'],
+  about: ['whoL', 'who', 'defL', 'quote'],
+  steps: ['h', 'items'],
+  type: ['items'],
+  grid: ['h', 'caps'],
 };
 
 // Asset paths: a bare file name lives in the case's own folder, work/<slug>/<slug>-assets/; anything with a "/" is
@@ -127,11 +131,13 @@ function validateStory(k) {
     need(k, STORY[b.type], `${where}: unknown story block — use one of ${Object.keys(STORY).join(', ')}`);
     sameShape(k, where, b.t);
     for (const key of STORY[b.type]) need(k, key in b.t.en, `${where}: t.en.${key} is missing`);
-    const files = [b.img, b.off, b.video, b.poster, b.logo, b.src, b.sounds?.on, b.sounds?.off, ...(b.imgs || []),
+    const files = [b.img, b.off, b.wide, b.video, b.poster, b.logo, b.src, b.sounds?.on, b.sounds?.off, b.intro?.mark, b.film?.mark, ...(b.fonts || []).map(f => f[1]), ...(b.imgs || []),
       ...(b.items || []).flatMap(v => [v.img, v.video, v.poster]), ...(b.tiles || []).map(t => t[2])].filter(Boolean);
     files.forEach(f => file(k, f, where));
-    const n = { pair: [b.imgs, b.t.en.alts], mark: [b.tiles, b.t.en.alts], palette: [b.colors, b.t.en.names], rail: [b.items, b.t.en.caps] }[b.type];
+    const n = { pair: [b.imgs, b.t.en.alts], mark: [b.tiles, b.t.en.alts], palette: [b.colors, b.t.en.names], rail: [b.items, b.t.en.caps], grid: [b.items, b.t.en.caps], type: [b.specs, b.t.en.items] }[b.type];
     if (n) need(k, Array.isArray(n[0]) && n[0].length === n[1].length, `${where}: the number of files/colours and of texts don't match`);
+    if (b.type === 'hero' && b.intro) need(k, b.t.en.play, `${where}: a hero with an intro needs t.play (the replay button)`);
+    if (b.film) need(k, b.intro && b.t.en.film, `${where}: film needs intro and t.film`);
   });
 }
 
