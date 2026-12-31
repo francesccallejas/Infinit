@@ -7,7 +7,7 @@ export default {
   sec: 'food',
   services: ['brand', 'content', 'digital'],
   layout: 'story',
-  home: 'first',            // the newest case leads the home carousel
+  home: ['Relats', 'Induktor'], // home carousel: after Relats, next to Induktor (same row in the grid)
   d: { en: 'a burger with a Peking accent', ca: 'burger amb accent de Pequín', es: 'burger con acento de Pekín' },
   hero: 'on.webp',
   logo: 'burgs-logo-white.svg',

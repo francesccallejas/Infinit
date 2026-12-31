@@ -149,9 +149,17 @@ export function register(k) {
     img: asset(k, k.card?.img || k.hero), g: (k.card?.g || []).map(f => asset(k, f)) };
   entry.all = [entry.img, ...entry.g];
   // A work-in-progress project with the same name becomes this case, in its place; otherwise it goes after the last case.
-  // home: 'first' puts it first in the home carousel and the Work index (the newest case leads).
+  // home: [after, beside] places it in the home carousel and the Work index right after one project, with another beside it.
   const i = P.findIndex(p => p.n === k.name);
-  if (k.home === 'first') { if (i > -1) P.splice(i, 1); P.unshift(entry); }
+  if (k.home) { // home: ['Relats', 'Induktor'] → right after Relats, with Induktor pulled next to it
+    if (i > -1) P.splice(i, 1);
+    const [after, beside] = k.home, at = P.findIndex(p => p.n === after);
+    need(k, at > -1, `home: "${after}" is not a project`);
+    P.splice(at + 1, 0, entry);
+    const j = beside ? P.findIndex(p => p.n === beside) : -1;
+    if (beside) need(k, j > -1, `home: "${beside}" is not a project`);
+    if (j > -1 && j !== at + 2) P.splice(at + 2 - (j < at + 1 ? 1 : 0), 0, P.splice(j, 1)[0]);
+  }
   else if (i > -1) P[i] = entry;
   else P.splice(P.findLastIndex(p => p.page) + 1, 0, entry);
   const at = k.after ? CHAIN.indexOf(k.after) : -1;
