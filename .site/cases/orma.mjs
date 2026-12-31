@@ -74,7 +74,7 @@ export default {
       en: { items: [['Archivo Expanded', 'Headlines · capitals, always at 118% width', 'It has to be ready.'], ['General Sans', 'Text and interface', 'Every part is fitted on a real van.'], ['IBM Plex Mono', 'Every number: price, reference, torque, date', '0123456789']] },
       ca: { items: [['Archivo Expanded', 'Titulars · majúscules, sempre al 118% d’amplada', 'Ha d’estar preparada.'], ['General Sans', 'Text i interfície', 'Cada peça es munta en una furgoneta real.'], ['IBM Plex Mono', 'Cada número: preu, referència, parell, data', '0123456789']] },
       es: { items: [['Archivo Expanded', 'Titulares · mayúsculas, siempre al 118% de anchura', 'Tiene que estar preparada.'], ['General Sans', 'Texto e interfaz', 'Cada pieza se monta en una furgoneta real.'], ['IBM Plex Mono', 'Cada número: precio, referencia, par, fecha', '0123456789']] } } },
-    { type: 'pair', imgs: ['s-beadlock.webp', 's-front.webp'], t: {
+    { type: 'pair', imgs: ['s-beadlock.webp', 's-frontal-placa.webp'], t: {
       en: { alts: ['The Expedition Wheel with beadlock ring, three-quarter view, in a dark studio', 'The front of a sand-coloured Sprinter, with the winch built into the bumper and the ORMA plate on it'] },
       ca: { alts: ['Expedition Wheel amb anell beadlock, de tres quarts, en un estudi fosc', 'Frontal d’una Sprinter de color sorra, amb el cabrestant integrat al para-xocs i la placa d’ORMA'] },
       es: { alts: ['Expedition Wheel con anillo beadlock, de tres cuartos, en un estudio oscuro', 'Frontal de una Sprinter de color arena, con el cabrestante integrado en el parachoques y la placa de ORMA'] } } },
