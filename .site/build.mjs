@@ -16,6 +16,7 @@ import { studio } from './pages/studio.mjs';
 import { bunnker } from './pages/bunnker.mjs';
 import { relats } from './pages/relats.mjs';
 import { induktor } from './pages/induktor.mjs';
+import { story } from './pages/story.mjs';
 import { industrial } from './pages/industrial.mjs';
 import { automotive } from './pages/automotive.mjs';
 import { food } from './pages/food.mjs';
@@ -45,7 +46,7 @@ const out = (p, s) => { const f = join(ROOT, p); mkdirSync(dirname(f), { recursi
 
 // Cache-busting: short content hash per asset.
 const V = {};
-for (const f of ['base.css', 'home.css', 'inner.css', 'studio.css', 'seo.css', 'induktor.css', 'site.js']) {
+for (const f of ['base.css', 'home.css', 'inner.css', 'studio.css', 'seo.css', 'induktor.css', 'story.css', 'site.js']) {
   V[f] = createHash('sha1').update(readFileSync(join(ROOT, 'assets/site', f))).digest('hex').slice(0, 8);
 }
 for (const [k, f] of [['favicon.svg', 'favicon.svg'], ['favicon.ico', 'favicon.ico'], ['apple-touch-icon.png', 'assets/site/apple-touch-icon.png'], ['icon-192.png', 'assets/site/icon-192.png'], ['icon-512.png', 'assets/site/icon-512.png']]) {
@@ -58,7 +59,7 @@ const PAGES = [
   { page: 'bunnker', kind: 'work', render: bunnker },
   { page: 'relats', kind: 'work', render: relats },
   { page: 'induktor', kind: 'work', render: induktor },
-  ...CASE_LIST.map(k => ({ page: k.slug, kind: 'work', render: ctx => caseKit(ctx, k) })),
+  ...CASE_LIST.map(k => ({ page: k.slug, kind: 'work', render: ctx => k.layout === 'story' ? story(ctx, k) : caseKit(ctx, k) })),
   { page: 'industrial', kind: 'sector', render: industrial },
   { page: 'automotive', kind: 'sector', render: automotive },
   { page: 'food', kind: 'sector', render: food },

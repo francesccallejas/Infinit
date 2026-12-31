@@ -751,9 +751,68 @@ function seoPages() {
   }
 }
 
+/* ---------- story cases (.sy, story.css): sign switch, rails, videos, the client's site in a phone ---------- */
+function storyPage() {
+  const main = $('main.sy'); if (!main) return;
+  // The switch: two photos of the same moment; turning it on flickers like a neon sign, with its sound.
+  const hero = $('.sy-hero[data-on]', main), sw = hero && $('.sy-sw', hero);
+  if (sw) {
+    const snd = {}, lbl = $('span', sw);
+    const play = k => { const f = sw.dataset['snd' + k]; if (!f) return; const a = snd[k] || (snd[k] = new Audio(f)); a.currentTime = 0; a.volume = .6; const p = a.play(); p && p.catch(() => {}); };
+    sw.addEventListener('click', () => {
+      const on = hero.dataset.on !== 'true';
+      sw.setAttribute('aria-pressed', on); lbl.textContent = on ? sw.dataset.on : sw.dataset.off;
+      if (on && !RM) {
+        hero.dataset.on = 'false';
+        [[60, 100], [160, 190], [270, 290]].forEach(([a, b]) => { setTimeout(() => hero.dataset.on = 'true', a); setTimeout(() => hero.dataset.on = 'false', b); });
+        setTimeout(() => hero.dataset.on = 'true', 400);
+      } else hero.dataset.on = String(on);
+      play(on ? 'On' : 'Off');
+    });
+  }
+  // Rails: arrow buttons and arrow keys move one card.
+  const step = (el, k) => el && el.scrollBy({ left: k * (el.firstElementChild.offsetWidth + 10), behavior: RM ? 'auto' : 'smooth' });
+  $$('[data-rail]', main).forEach(b => b.addEventListener('click', () => step(d.getElementById(b.dataset.rail), +b.dataset.d)));
+  $$('.sy-strip', main).forEach(el => el.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); step(el, e.key === 'ArrowRight' ? 1 : -1); } }));
+  // Videos load near the viewport and only play while visible (with reduced motion they show their first frame).
+  const vio = new IntersectionObserver(es => es.forEach(x => {
+    const v = x.target;
+    if (x.isIntersecting) { if (!v.src) { v.preload = 'auto'; v.src = v.dataset.src; } if (!RM) { const p = v.play(); p && p.catch(() => {}); } }
+    else if (!v.paused) v.pause();
+  }), { rootMargin: '200px 0px' });
+  $$('video[data-src]', main).forEach(v => vio.observe(v));
+  // The client's site inside the phone, at a real phone width, scaled to fit. When it comes into view it drifts down
+  // on its own (hint + progress bar); the first touch, wheel or key inside hands it over to the visitor.
+  const ph = $('.sy-phone', main), wf = ph && $('iframe', ph);
+  if (!wf) return;
+  const sc = wf.parentElement;
+  const fit = () => { const k = sc.clientWidth / 390; wf.style.transform = `scale(${k})`; wf.style.height = (sc.clientHeight * .94 / k) + 'px'; };
+  if (window.ResizeObserver) new ResizeObserver(fit).observe(sc); fit();
+  let auto = false, raf = 0, dir = 1, wait = 0;
+  const doc = () => { try { return wf.contentDocument; } catch (_) { return null; } };
+  
+  const tick = t => {
+    const dd = doc(); if (!auto || !dd) return;
+    const e = dd.scrollingElement, max = e.scrollHeight - e.clientHeight;
+    if (wait) { if (t > wait) wait = 0; }
+    else { e.scrollTop += dir * (dir > 0 ? .9 : 6); if (e.scrollTop >= max - 1) { dir = -1; wait = t + 1200; } else if (e.scrollTop <= 0 && dir < 0) { dir = 1; wait = t + 1600; } }
+    raf = requestAnimationFrame(tick);
+  };
+  const stop = () => { auto = false; cancelAnimationFrame(raf); ph.classList.add('used'); };
+  wf.addEventListener('load', () => {
+    const dd = doc(); if (!dd) return;
+    ['pointerdown', 'touchstart', 'wheel', 'keydown'].forEach(ev => dd.addEventListener(ev, stop, { passive: true }));
+  });
+  new IntersectionObserver(es => es.forEach(x => {
+    if (x.isIntersecting && !wf.src) wf.src = wf.dataset.src;
+    if (x.isIntersecting && x.intersectionRatio >= .6 && !ph.classList.contains('used') && !RM) { if (!auto) { auto = true; wait = performance.now() + 900; raf = requestAnimationFrame(tick); } }
+    else if (auto && x.intersectionRatio < .6) { auto = false; cancelAnimationFrame(raf); }
+  }), { threshold: [0, .6], rootMargin: '300px 0px 0px' }).observe(ph);
+}
+
 /* ================= init ================= */
 roll(); mag(); cursor(); smooth(); brake(); anchors(); copy(); nav(); langs(); marquees(); videos(); heroes();
-if (page === 'home') homePage(); else if (page === 'studio') studioPage(); else if (page === 'work') casePage(); else seoPages();
+if (page === 'home') homePage(); else if (page === 'studio') studioPage(); else if (page === 'work') { casePage(); storyPage(); } else seoPages();
 clock(); setInterval(clock, 1000);
 // Line splitting needs the real font; if it is slow, split now and again once it arrives.
 let fontLate = 0;

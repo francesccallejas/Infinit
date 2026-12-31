@@ -1,41 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://www.weareinfinit.com/en/</loc><lastmod>2026-10-12</lastmod>
+<url><loc>https://www.weareinfinit.com/en/</loc><lastmod>2026-12-31</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/home.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/</loc><lastmod>2026-10-12</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/</loc><lastmod>2026-12-31</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/home.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/</loc><lastmod>2026-10-12</lastmod>
+<url><loc>https://www.weareinfinit.com/es/</loc><lastmod>2026-12-31</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/home.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/studio/</loc><lastmod>2026-10-06</lastmod>
+<url><loc>https://www.weareinfinit.com/en/studio/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/studio/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/studio/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/studio/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/studio/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/studio.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/studio/</loc><lastmod>2026-10-06</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/studio/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/studio/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/studio/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/studio/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/studio/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/studio.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/studio/</loc><lastmod>2026-10-06</lastmod>
+<url><loc>https://www.weareinfinit.com/es/studio/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/studio/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/studio/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/studio/"/>
@@ -105,6 +105,27 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/work/induktor/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/induktor.jpg</image:loc></image:image>
 </url>
+<url><loc>https://www.weareinfinit.com/en/work/burgs/</loc><lastmod>2026-12-31</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/work/burgs/"/>
+  <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/work/burgs/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/work/burgs/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/work/burgs/"/>
+  <image:image><image:loc>https://www.weareinfinit.com/work/burgs/burgs-assets/on.webp</image:loc></image:image>
+</url>
+<url><loc>https://www.weareinfinit.com/ca/work/burgs/</loc><lastmod>2026-12-31</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/work/burgs/"/>
+  <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/work/burgs/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/work/burgs/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/work/burgs/"/>
+  <image:image><image:loc>https://www.weareinfinit.com/work/burgs/burgs-assets/on.webp</image:loc></image:image>
+</url>
+<url><loc>https://www.weareinfinit.com/es/work/burgs/</loc><lastmod>2026-12-31</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/work/burgs/"/>
+  <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/work/burgs/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/work/burgs/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/work/burgs/"/>
+  <image:image><image:loc>https://www.weareinfinit.com/work/burgs/burgs-assets/on.webp</image:loc></image:image>
+</url>
 <url><loc>https://www.weareinfinit.com/en/industrial-branding/</loc><lastmod>2026-10-13</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/industrial-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/industrial-branding/"/>
@@ -147,84 +168,84 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/automotive-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/automotive.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/food-branding/</loc><lastmod>2026-10-05</lastmod>
+<url><loc>https://www.weareinfinit.com/en/food-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/food-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/food-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/food-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/food-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/food.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/food-branding/</loc><lastmod>2026-10-05</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/food-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/food-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/food-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/food-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/food-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/food.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/food-branding/</loc><lastmod>2026-10-05</lastmod>
+<url><loc>https://www.weareinfinit.com/es/food-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/food-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/food-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/food-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/food-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/food.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/pharma-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/en/pharma-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/pharma-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/pharma-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/pharma-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/pharma-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/pharma.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/pharma-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/pharma-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/pharma-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/pharma-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/pharma-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/pharma-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/pharma.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/pharma-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/es/pharma-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/pharma-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/pharma-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/pharma-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/pharma-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/pharma.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/real-estate-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/en/real-estate-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/real-estate-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/real-estate-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/real-estate-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/real-estate-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/realestate.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/real-estate-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/real-estate-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/real-estate-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/real-estate-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/real-estate-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/real-estate-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/realestate.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/real-estate-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/es/real-estate-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/real-estate-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/real-estate-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/real-estate-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/real-estate-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/realestate.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/tech-branding/</loc><lastmod>2026-10-06</lastmod>
+<url><loc>https://www.weareinfinit.com/en/tech-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/tech-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/tech-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/tech-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/tech-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/tech.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/tech-branding/</loc><lastmod>2026-10-06</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/tech-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/tech-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/tech-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/tech-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/tech-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/tech.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/tech-branding/</loc><lastmod>2026-10-06</lastmod>
+<url><loc>https://www.weareinfinit.com/es/tech-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/tech-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/tech-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/tech-branding/"/>
@@ -273,21 +294,21 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/international-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/international.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/fashion-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/en/fashion-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/fashion-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/fashion-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/fashion-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/fashion-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/fashion.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/fashion-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/fashion-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/fashion-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/fashion-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/fashion-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/fashion-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/fashion.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/fashion-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/es/fashion-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/fashion-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/fashion-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/fashion-branding/"/>
@@ -315,84 +336,84 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/energy-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/energy.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/outdoor-leisure-branding/</loc><lastmod>2026-10-09</lastmod>
+<url><loc>https://www.weareinfinit.com/en/outdoor-leisure-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/outdoor-leisure-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/outdoor-leisure-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/outdoor-leisure-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/outdoor-leisure-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/leisure.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/outdoor-leisure-branding/</loc><lastmod>2026-10-09</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/outdoor-leisure-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/outdoor-leisure-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/outdoor-leisure-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/outdoor-leisure-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/outdoor-leisure-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/leisure.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/outdoor-leisure-branding/</loc><lastmod>2026-10-09</lastmod>
+<url><loc>https://www.weareinfinit.com/es/outdoor-leisure-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/outdoor-leisure-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/outdoor-leisure-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/outdoor-leisure-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/outdoor-leisure-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/leisure.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/merger-acquisition-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/en/merger-acquisition-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/merger-acquisition-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/merger-acquisition-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/merger-acquisition-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/merger-acquisition-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/mergers.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/merger-acquisition-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/merger-acquisition-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/merger-acquisition-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/merger-acquisition-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/merger-acquisition-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/merger-acquisition-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/mergers.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/merger-acquisition-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/es/merger-acquisition-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/merger-acquisition-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/merger-acquisition-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/merger-acquisition-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/merger-acquisition-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/mergers.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/brand-launch/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/en/brand-launch/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/brand-launch/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/brand-launch/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/brand-launch/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/brand-launch/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/launch.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/brand-launch/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/brand-launch/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/brand-launch/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/brand-launch/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/brand-launch/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/brand-launch/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/launch.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/brand-launch/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/es/brand-launch/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/brand-launch/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/brand-launch/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/brand-launch/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/brand-launch/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/launch.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/employer-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/en/employer-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/employer-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/employer-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/employer-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/employer-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/employer.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/employer-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/employer-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/employer-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/employer-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/employer-branding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/employer-branding/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/employer.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/employer-branding/</loc><lastmod>2026-10-04</lastmod>
+<url><loc>https://www.weareinfinit.com/es/employer-branding/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/employer-branding/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/employer-branding/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/employer-branding/"/>
@@ -462,42 +483,42 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/fractional-cmo/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/cmo.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/sectors/</loc><lastmod>2026-10-06</lastmod>
+<url><loc>https://www.weareinfinit.com/en/sectors/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/sectors/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/sectors/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/sectors/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/sectors/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/sectors.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/sectors/</loc><lastmod>2026-10-06</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/sectors/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/sectors/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/sectors/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/sectors/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/sectors/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/sectors.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/sectors/</loc><lastmod>2026-10-06</lastmod>
+<url><loc>https://www.weareinfinit.com/es/sectors/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/sectors/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/sectors/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/sectors/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/sectors/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/sectors.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/en/work/</loc><lastmod>2026-10-09</lastmod>
+<url><loc>https://www.weareinfinit.com/en/work/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/work/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/work/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/work/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/work/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/workidx.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/ca/work/</loc><lastmod>2026-10-09</lastmod>
+<url><loc>https://www.weareinfinit.com/ca/work/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/work/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/work/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/work/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://www.weareinfinit.com/en/work/"/>
   <image:image><image:loc>https://www.weareinfinit.com/assets/site/og/workidx.jpg</image:loc></image:image>
 </url>
-<url><loc>https://www.weareinfinit.com/es/work/</loc><lastmod>2026-10-09</lastmod>
+<url><loc>https://www.weareinfinit.com/es/work/</loc><lastmod>2026-10-12</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://www.weareinfinit.com/en/work/"/>
   <xhtml:link rel="alternate" hreflang="ca" href="https://www.weareinfinit.com/ca/work/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://www.weareinfinit.com/es/work/"/>

@@ -16,7 +16,8 @@ const DIR = new URL('./cases/', import.meta.url);
 const NOT_SECTOR = ['home', 'studio', 'bunnker', 'relats', 'induktor', 'sectors', 'workidx', 'journal'];
 const SERVICES = S.map(s => s.k);
 // Text a case must never ship with (the method: no invented or unconfirmed figures, no leftovers).
-const PLACEHOLDER = /\[XX\]|\bTODO\b|\bTBD\b|lorem ipsum/i;
+// TODO / TBD only in capitals: Spanish "todo" (everything) is a real word.
+const PLACEHOLDER = /\[XX\]|\bTODO\b|\bTBD\b|[Ll]orem ipsum/;
 
 // Block types and the copy each one needs in every language (see _example.mjs).
 export const BLOCKS = {
@@ -31,6 +32,21 @@ export const BLOCKS = {
   image: ['l', 'h', 'alt'],
   system: ['l', 'h', 'sw', 'typeL'],
   text: ['l', 'h', 'p'],
+};
+
+// Story layout (layout: 'story', rendered by pages/story.mjs): the case told with the brand's own material.
+export const STORY = {
+  hero: ['l', 'alt'],
+  statement: ['p'],
+  photo: ['alt'],
+  pair: ['alts'],
+  line: ['l', 'p'],
+  mark: ['l', 'l2', 'p', 'alts'],
+  palette: ['alt', 'names'],
+  rail: ['h', 'caps'],
+  social: ['l', 'h', 'p'],
+  web: ['l', 'h', 'p', 'title', 'hint'],
+  close: ['p'],
 };
 
 // Asset paths: a bare file name lives in the case's own folder, work/<slug>/<slug>-assets/; anything with a "/" is
@@ -87,6 +103,7 @@ export function validate(k) {
   for (const key of ['title', 'desc', 'h1', 'meta']) need(k, k.copy.en[key], `copy.en.${key} is missing`);
   need(k, k.copy.en.meta.some(r => /^sector$/i.test(r[0])), 'copy.meta needs a "Sector" row (it links to the sector page)');
   need(k, Array.isArray(k.blocks) && k.blocks.length, 'blocks is empty');
+  if (k.layout === 'story') { validateStory(k); return k; }
   need(k, k.blocks.filter(b => b.type === 'carousel').length <= 1, 'only one carousel per case');
   k.blocks.forEach((b, i) => {
     const where = `blocks[${i}] (${b.type})`;
@@ -100,6 +117,22 @@ export function validate(k) {
   });
   if (k.proof) { file(k, k.proof.img, 'proof.img'); sameShape(k, 'proof', k.proof.t); for (const key of ['caseL', 'caseH', 'caseP', 'caseBtn']) need(k, k.proof.t.en[key], `proof.t.en.${key} is missing`); }
   return k;
+}
+
+function validateStory(k) {
+  need(k, k.blocks[0].type === 'hero', 'a story case starts with a hero block');
+  need(k, k.blocks.some(b => b.type === 'statement'), 'a story case needs a statement block (it carries the meta rows)');
+  k.blocks.forEach((b, i) => {
+    const where = `blocks[${i}] (${b.type})`;
+    need(k, STORY[b.type], `${where}: unknown story block — use one of ${Object.keys(STORY).join(', ')}`);
+    sameShape(k, where, b.t);
+    for (const key of STORY[b.type]) need(k, key in b.t.en, `${where}: t.en.${key} is missing`);
+    const files = [b.img, b.off, b.video, b.poster, b.logo, b.src, b.sounds?.on, b.sounds?.off, ...(b.imgs || []),
+      ...(b.items || []).flatMap(v => [v.img, v.video, v.poster]), ...(b.tiles || []).map(t => t[2])].filter(Boolean);
+    files.forEach(f => file(k, f, where));
+    const n = { pair: [b.imgs, b.t.en.alts], mark: [b.tiles, b.t.en.alts], palette: [b.colors, b.t.en.names], rail: [b.items, b.t.en.caps] }[b.type];
+    if (n) need(k, Array.isArray(n[0]) && n[0].length === n[1].length, `${where}: the number of files/colours and of texts don't match`);
+  });
 }
 
 const load = async names => Promise.all(names.map(async f => ({ file: f, ...(await import(new URL(f, DIR))).default })));
