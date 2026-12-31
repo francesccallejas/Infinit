@@ -41,7 +41,7 @@ export function home(ctx) {
   const intro = `<section class="intro" id="intro"><div class="intro-s"><div class="intro-c"><span class="lbl">INFINIT©</span><p id="inp">${fill(t.intro)}</p></div></div></section>`;
 
   const work = `<section id="work" data-stop><div class="sh"><h2 class="h2 em" data-lines>${t.workH}</h2><div class="seg" id="seg" role="group" aria-label="${esc(t.viewsLabel)}"><i></i><button type="button" class="on" aria-pressed="true">${esc(t.segDrag)}</button><button type="button" aria-pressed="false">${esc(t.segGrid)}</button></div></div>
-<div id="wv"><div class="wv-car"><div class="car" id="car" data-cur="${esc(t.cDrag)}"><div class="car-t" id="ct">${P.map(card).join('')}</div></div><div class="hint lbl"><span>${esc(t.hintL)}</span><span>${esc(t.hintR)}</span></div></div>
+<div id="wv"><div class="wv-car"><div class="car" id="car" data-cur="${esc(t.cDrag)}"><div class="car-t" id="ct">${P.map(card).join('')}</div></div><div class="hint lbl"><span>${esc(t.hintL)}</span><span>${esc(t.hintR.replace("#", P.length))}</span></div></div>
 <div class="wv-gr" hidden><div class="gr"></div></div></div></section>`;
 
   const SH = HS.slice(0, 5);

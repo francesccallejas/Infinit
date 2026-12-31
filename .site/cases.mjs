@@ -149,8 +149,10 @@ export function register(k) {
     img: asset(k, k.card?.img || k.hero), g: (k.card?.g || []).map(f => asset(k, f)) };
   entry.all = [entry.img, ...entry.g];
   // A work-in-progress project with the same name becomes this case, in its place; otherwise it goes after the last case.
+  // home: 'first' puts it first in the home carousel and the Work index (the newest case leads).
   const i = P.findIndex(p => p.n === k.name);
-  if (i > -1) P[i] = entry;
+  if (k.home === 'first') { if (i > -1) P.splice(i, 1); P.unshift(entry); }
+  else if (i > -1) P[i] = entry;
   else P.splice(P.findLastIndex(p => p.page) + 1, 0, entry);
   const at = k.after ? CHAIN.indexOf(k.after) : -1;
   if (k.after) need(k, at > -1, `after "${k.after}" is not a case`);
