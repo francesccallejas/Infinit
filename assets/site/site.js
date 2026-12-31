@@ -770,6 +770,28 @@ function storyPage() {
       play(on ? 'On' : 'Off');
     });
   }
+  // The client's logo intro (.sy-intro): plays once on arrival (hero) or when the stage comes into view; the buttons
+  // replay it with its sound (two beats, the second harder, then the air as the mark opens), made with Web Audio.
+  let ac = null, nb = null;
+  const actx = () => {
+    if (!ac) { const C = window.AudioContext || window.webkitAudioContext; if (!C) return null; ac = new C();
+      try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (_) {}
+      nb = ac.createBuffer(1, ac.sampleRate, ac.sampleRate); const dd = nb.getChannelData(0); for (let i = 0; i < dd.length; i++) dd[i] = Math.random() * 2 - 1; }
+    if (ac.state !== 'running') ac.resume(); return ac;
+  };
+  const noise = (t, dur, f0, f1, q, g) => { const a = actx(); if (!a) return; const s = a.createBufferSource(); s.buffer = nb; const bp = a.createBiquadFilter(); bp.type = 'bandpass'; bp.Q.value = q; bp.frequency.setValueAtTime(f0, t); bp.frequency.exponentialRampToValueAtTime(f1, t + dur); const v = a.createGain(); v.gain.setValueAtTime(.0001, t); v.gain.exponentialRampToValueAtTime(g, t + Math.min(.01, dur / 4)); v.gain.exponentialRampToValueAtTime(.0001, t + dur); s.connect(bp); bp.connect(v); v.connect(a.destination); s.start(t); s.stop(t + dur + .02); };
+  const beat = (t, g) => { const a = actx(); if (!a) return; const o = a.createOscillator(); o.frequency.setValueAtTime(95, t); o.frequency.exponentialRampToValueAtTime(42, t + .14); const v = a.createGain(); v.gain.setValueAtTime(.0001, t); v.gain.exponentialRampToValueAtTime(g, t + .006); v.gain.exponentialRampToValueAtTime(.0001, t + .2); o.connect(v); v.connect(a.destination); o.start(t); o.stop(t + .24); noise(t, .05, 600, 300, 1.5, g * .4); };
+  const introSound = () => { const a = actx(); if (!a) return; const t = a.currentTime + .03; beat(t + .07, .55); beat(t + .3, .85); noise(t + .62, .42, 400, 3200, 1.2, .16); };
+  const runIntro = el => { if (!el) return; el.classList.remove('go'); void el.offsetWidth; el.classList.add('go'); };
+  const hin = $('.sy-hin', main);
+  if (hin && !RM) runIntro(hin);
+  $$('[data-intro]', main).forEach(b => b.addEventListener('click', () => {
+    const el = b.classList.contains('sy-stage') ? $('.sy-intro', b) : hin;
+    if (el === hin && RM) { hin.style.display = 'grid'; }
+    runIntro(el); introSound();
+  }));
+  const stage = $('.sy-stage', main);
+  if (stage && !RM) { const so = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { runIntro($('.sy-intro', stage)); so.disconnect(); } }), { threshold: .6 }); so.observe(stage); }
   // Rails: arrow buttons and arrow keys move one card.
   const step = (el, k) => el && el.scrollBy({ left: k * (el.firstElementChild.offsetWidth + 10), behavior: RM ? 'auto' : 'smooth' });
   $$('[data-rail]', main).forEach(b => b.addEventListener('click', () => step(d.getElementById(b.dataset.rail), +b.dataset.d)));
